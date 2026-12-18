@@ -1,0 +1,2 @@
+cbd2f24877b8fe773963a177b0594e0e4ea1498d1ee0aef4863ad1fa3ba8635e  sinif-yonetim-agent_0.7.2_amd64.deb
+94195a1943300ea1c593a2dbb72a58a5b1238a5db8ea1a32d97e4ec140f18e77  sinif-yonetim-ogretmen-paneli_0.7.2_amd64.deb
