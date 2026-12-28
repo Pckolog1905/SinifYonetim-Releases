@@ -1,7 +1,7 @@
 # SinifYonetim-Releases
 SınıfYönetim uygulamasının Windows ve Pardus kurulum paketleri.
 
-Sınıf Yönetim 0.7.3
+Sınıf Yönetim 0.7.4
 
 Sınıf Yönetim, Windows ve Pardus işletim sistemlerinde çalışan bilgisayar sınıfı yönetim uygulamasıdır. Çapraz şekilde işletim sistemlerini destekler.
 
@@ -22,6 +22,9 @@ Uzaktan bilgisayar yönetimi
 Ekran görüntüsü ve uzaktan ekran özellikleri
 
 Mesaj gönderme ve bilgisayar kontrolü
+
+**0.7.4 Sürüm Güncellemeleri:**
+Otomatik Güncelleme Özelliği Geldi.
 
 **0.7.3 Sürüm Güncellemeleri:**
 Ekran Yayınlama iyileştirildi, 1920x1080 seçeneği geldi.
