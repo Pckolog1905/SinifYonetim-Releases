@@ -8,8 +8,8 @@
       "url": "https://github.com/Pckolog1905/SinifYonetim-Releases/releases/download/v0.7.3/S%C4%B1n%C4%B1f%20Y%C3%B6netim%20%C3%96%C4%9Fretmen%20Paneli_0.7.3_x64-setup.exe"
     },
     "linux-x86_64": {
-      "signature": "<DEB_SIG_ICERIGI>",
-      "url": "https://github.com/Pckolog1905/SinifYonetim-Releases/releases/download/v0.7.3/sinif-teacher-panel_0.7.3_amd64.deb"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRQlF2Uyt3dnFRMldUTmxqeHJrSVo0UWhzTWVQM3pwaXFEbEFGekNnR0trVlNyTE93RjV3cTYrU0d1SDJoMFZoT29YWWkydkVSTmVySCt6NHU4ejEvSTNDTkI1MjBmK0FBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDQwNTY5CWZpbGU6c2luaWYteW9uZXRpbS1vZ3JldG1lbi1wYW5lbGlfMC43LjNfYW1kNjQuZGViCXZlcnNpb246MC43LjMKMmRFdnNtbEFLNjlSUDc4SDhlSXFQMFo3dnVFQXprTUNBR0RLVHRsVDNMNU0zWVlMc0M0cWFDNitGV2FRb2xvUFN3MWVEc0svVmZYZWF1VnBlVVVOQkE9PQo=",
+      "url": "https://github.com/Pckolog1905/SinifYonetim-Releases/releases/download/v0.7.3/sinif-yonetim-ogretmen-paneli_0.7.3_amd64.deb"
     }
   }
 }
