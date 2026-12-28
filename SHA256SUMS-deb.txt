@@ -1,0 +1,2 @@
+e5609c1fc3dbe798038bbfb0446dc09731106974fd376065bf836dfb6be3a297  sinif-yonetim-agent_0.7.3_amd64.deb
+1b74b2bb129b43a3732606270377f086445d53022cb4a5c58cb5665b5f38bbbc  sinif-yonetim-ogretmen-paneli_0.7.3_amd64.deb
