@@ -1,14 +1,14 @@
 {
   "version": "0.7.4",
-  "pub_date": "2026-12-28T00:29:18Z",
-  "notes": "Sınıf Yönetim Öğretmen Paneli 0.7.4 güncellemesi (Windows NSIS + Pardus/Linux)",
+  "pub_date": "2026-12-28T11:20:00Z",
+  "notes": "Sınıf Yönetim 0.7.4: ekran yayını girdi kilitleme, güvenli agent güncelleme ve sürüm senkronu",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRQlF2Uyt3dnFRMlJFY08vZ2V5Z2ZxblRGSTFLT2VoZXNFMTBIY1k0R0IxWk14Wm4wSnNUMkp2bTVoQVlVV04xWllPbFlrRm5lRkozbVZCaHFPbDRDUmlTdnd0L1RLVXdJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDQ3Mzk2CWZpbGU6U8SxbsSxZiBZw7ZuZXRpbSDDlsSfcmV0bWVuIFBhbmVsaV8wLjcuM194NjQtc2V0dXAuZXhlCXZlcnNpb246MC43LjMKVmV6MnpsRDJoN0hwN2RjV2UwTVM4MmJtWDBDcUJ4TVllWlpPWkZOOEE5MVVRZHc3WVY5SHpnVjltcXBvWitKOXhiOC9QQ0FQdm5CcXhNT2VrcGExRFE9PQo=",
+      "signature": "<.exe.sig dosyasının tam içeriği>",
       "url": "https://github.com/Pckolog1905/SinifYonetim-Releases/releases/download/v0.7.4/S%C4%B1n%C4%B1f%20Y%C3%B6netim%20%C3%96%C4%9Fretmen%20Paneli_0.7.4_x64-setup.exe"
     },
     "linux-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRQlF2Uyt3dnFRMldUTmxqeHJrSVo0UWhzTWVQM3pwaXFEbEFGekNnR0trVlNyTE93RjV3cTYrU0d1SDJoMFZoT29YWWkydkVSTmVySCt6NHU4ejEvSTNDTkI1MjBmK0FBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDQwNTY5CWZpbGU6c2luaWYteW9uZXRpbS1vZ3JldG1lbi1wYW5lbGlfMC43LjNfYW1kNjQuZGViCXZlcnNpb246MC43LjMKMmRFdnNtbEFLNjlSUDc4SDhlSXFQMFo3dnVFQXprTUNBR0RLVHRsVDNMNU0zWVlMc0M0cWFDNitGV2FRb2xvUFN3MWVEc0svVmZYZWF1VnBlVVVOQkE9PQo=",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRQlF2Uyt3dnFRMlFwZEl6NWV5Y0V5K3hmdzNGWjJBeUdEUWlPV2UrWHRBR3U5YzB6N1hHaVlqQnk5MFg4TWNxTG9uYTNHcDczVjN3aGpsWXVxdjBqbDhsOWw5dGpRSHcwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDU0NzA3CWZpbGU6c2luaWYteW9uZXRpbS1vZ3JldG1lbi1wYW5lbGlfMC43LjRfYW1kNjQuZGViCXZlcnNpb246MC43LjQKVitGK1YvaDBRMWZrdGZ3U2drbjRZUU41OXVNZWtmd3VvM01LUk8vaXlSaVR5L1p2NDg3UGcvZFFpcExiSVhPOTBCc2dpb1ZkdWlDTGVsU3FtazRsREE9PQo=",
       "url": "https://github.com/Pckolog1905/SinifYonetim-Releases/releases/download/v0.7.4/sinif-yonetim-ogretmen-paneli_0.7.4_amd64.deb"
     }
   }
